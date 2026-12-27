@@ -26,6 +26,6 @@ The license covers the track data only. It does not cover the GTrace app, name a
 
 ## Corrections and new tracks
 
-Send a track from the GTrace app with "Submit to the track database", or email <gtrace@iapp.nl>.
+Send a track from the GTrace app with "Submit to the track database", or email <info@gtrace.nl>.
 
 GTrace is made by iapp B.V. and is not affiliated with the circuits named in the database.

@@ -43,7 +43,7 @@ If you are not satisfied with our answer, you can complain to your data protecti
 
 ## Contact
 
-GTrace is made by iapp B.V., Burcht 42 Veldhoven, The Netherlands. We are responsible for the personal data described here. Email us at <gtrace@iapp.nl>.
+GTrace is made by iapp B.V., Burcht 42 Veldhoven, The Netherlands. We are responsible for the personal data described here. Email us at <info@gtrace.nl>.
 
 ## Changes
 
