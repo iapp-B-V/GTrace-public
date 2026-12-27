@@ -26,6 +26,10 @@ The SD card is not a private store: anyone who has it may be able to read the re
 
 We do not sell your data or use it for advertising. Apple and GitHub handle data under their own policies: [Apple](https://www.apple.com/legal/privacy/) and [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Where another company handles your data for us, such as our email provider, we require it to protect that data as this policy describes.
 
+## This website
+
+www.gtrace.nl uses no cookies, analytics or advertising, and it loads nothing from other companies. The site is hosted for us by STRATO GmbH on servers in Germany. When you visit, the web server records your IP address, the page you open, the time and your browser type. This is needed to deliver the site and keep it secure, which is our legitimate interest. STRATO states that it keeps visitors’ IP addresses for at most seven days. We can see the server’s access logs for up to six weeks.
+
 ## Keeping and deleting data
 
 - **On your device:** data stays until you delete it. Deleting the app removes the data stored on that device.
